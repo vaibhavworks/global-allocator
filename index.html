@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Global School Locator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<!-- ================= LOADER ================= -->
+<div id="loader">
+
+    <div class="loader-content">
+
+        <img src="assets/ieslogo.png" alt="IES Logo" class="loader-logo">
+
+        <h1 class="loader-title">
+            Institute of Education Sciences
+        </h1>
+
+        <p class="loader-text">
+            Welcome to the Institute of Education Sciences (IES), 
+            the nation's leading source for rigorous, independent 
+            education research, evaluation, and statistics.
+        </p>
+
+        <div class="loader-line"></div>
+
+    </div>
+
+</div>
+<body>
+
+  <header class="navbar">
+    <!-- Government Top Info Bar -->
+<div class="top-bar">
+    <div class="container top-bar-container">
+        <div class="gov-left">
+            US An official website of the United States government
+        </div>
+        <div class="gov-right">
+            <a href="#">The Nation's Report Card</a>
+            <a href="#">ERIC Database</a>
+        </div>
+    </div>
+</div>
+    <div class="container nav-container">
+
+        <!-- Left Logo Section -->
+        <div class="logo-section">
+             <img src="assets/ieslogo.png" alt="IES Logo" class="logo-image">
+
+            <div class="logo-text">
+                <span class="small-text">Institute of</span>
+                <strong>Education Sciences</strong>
+            </div>
+        </div>
+
+       <nav class="nav-links">
+
+    <div class="dropdown">
+        <a href="">What we do</a>
+        <div class="dropdown-menu">
+            <a href="pages/research.html" target="_blank">Research</a>
+            <a href="pages/statistics.html " target="_blank">Statistics</a>
+            <a href="pages/reports.html" target="_blank">Reports</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <a href="#">Use our work</a>
+        <div class="dropdown-menu">
+            <a href="pages/data-tools.html" target="_blank">Data Tools</a>
+            <a href="pages/publications.html" target="_blank">Publications</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <a href="#">Explore funding</a>
+        <div class="dropdown-menu">
+            <a href="pages/grants.html" target="_blank">Grants</a>
+            <a href="pages/programs.html" target="_blank">Programs</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <a href="#">Learn with us</a>
+        <div class="dropdown-menu">
+            <a href="pages/workshops.html" target="_blank">Workshops</a>
+            <a href="pages/events.html" target="_blank">Events</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <a href="#">About us</a>
+        <div class="dropdown-menu">
+            <a href="pages/mission.html" target="_blank">Mission</a>
+            <a href="pages/leadership.html" target="_blank">Leadership</a>
+        </div>
+    </div>
+
+</nav>
+
+
+       
+        <!-- Mobile Menu -->
+        <div class="hamburger">
+            ☰
+        </div>
+
+    </div>
+</header>
+
+ <!-- HERO + SEARCH SECTION -->
+<section class="hero">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+            <h1>
+                Discover Schools & Colleges
+                <span class="highlight">Across the Nation</span>
+            </h1>
+
+            <p>
+                Access verified institutional data and explore education insights
+                using official and trusted sources.
+            </p>
+        </div>
+
+        <!-- Search Card -->
+        <div class="search-card">
+
+            <h2>Find an Institution</h2>
+
+            <form class="search-grid">
+
+    <div class="form-group">
+        <input type="text" required>
+        <label>School Name</label>
+    </div>
+
+    <div class="form-group">
+        <input type="text" required>
+        <label>City</label>
+    </div>
+
+    <div class="form-group">
+        <input type="text" required>
+        <label>State</label>
+    </div>
+
+    <div class="form-group">
+        <input type="text" required>
+        <label>Zip Code</label>
+    </div>
+
+    <div class="form-group">
+        <select required>
+            <option value="" disabled selected hidden></option>
+            <option>Public</option>
+            <option>Private</option>
+            <option>Postsecondary</option>
+        </select>
+        <label>Institution Type</label>
+    </div>
+
+    <div class="form-group">
+        <select required>
+            <option value="" disabled selected hidden></option>
+            <option>Name</option>
+            <option>City</option>
+        </select>
+        <label>Sort By</label>
+    </div>
+
+    <button type="submit" class="primary-btn full-width">
+        Search
+    </button>
+
+</form>
+
+        </div>
+
+    </div>
+    <!-- STATS SECTION -->
+<!-- Raw Statistics Section -->
+<section class="stats-section">
+    <div class="container">
+
+        <div class="stats-header">
+            <h2>Education Data Summary</h2>
+            <p>Official statistical overview based on available dataset</p>
+        </div>
+
+        <div class="stats-grid">
+
+            <div class="stat-box">
+                <h3>Total Institutions</h3>
+                <p class="stat-number">12,458</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Public Institutions</h3>
+                <p class="stat-number">7,832</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Private Institutions</h3>
+                <p class="stat-number">3,421</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Postsecondary</h3>
+                <p class="stat-number">1,205</p>
+            </div>
+
+        </div>
+
+        <!-- State Distribution Table -->
+        <div class="raw-table-wrapper">
+            <h3 class="table-title">Top 5 States by Institution Count</h3>
+
+            <table class="raw-table">
+                <thead>
+                    <tr>
+                        <th>State</th>
+                        <th>Total Institutions</th>
+                        <th>Public</th>
+                        <th>Private</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>California</td>
+                        <td>2,540</td>
+                        <td>1,620</td>
+                        <td>920</td>
+                    </tr>
+                    <tr>
+                        <td>Texas</td>
+                        <td>1,980</td>
+                        <td>1,200</td>
+                        <td>780</td>
+                    </tr>
+                    <tr>
+                        <td>New York</td>
+                        <td>1,430</td>
+                        <td>910</td>
+                        <td>520</td>
+                    </tr>
+                    <tr>
+                        <td>Florida</td>
+                        <td>1,210</td>
+                        <td>770</td>
+                        <td>440</td>
+                    </tr>
+                    <tr>
+                        <td>Illinois</td>
+                        <td>950</td>
+                        <td>610</td>
+                        <td>340</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</section>
+
+</section>
+<!-- ================= WHAT WE DO ================= -->
+
+<section class="what-we-do">
+    <div class="container">
+
+        <h2 class="section-title">What We Do</h2>
+
+        <div class="services-grid">
+
+            <div class="service-card active" onclick="toggleService(0)">
+                <div class="icon">📊</div>
+                <h3>Fund Education Sciences</h3>
+                <p>Support rigorous research initiatives to improve education outcomes nationwide.</p>
+            </div>
+
+            <div class="service-card" onclick="toggleService(1)">
+                <div class="icon">🧪</div>
+                <h3>Evaluate Federal Programs</h3>
+                <p>Assess effectiveness of federally funded education initiatives.</p>
+            </div>
+
+            <div class="service-card" onclick="toggleService(2)">
+                <div class="icon">📚</div>
+                <h3>Support Evidence-Based Policies</h3>
+                <p>Promote research-backed strategies for academic success.</p>
+            </div>
+
+            <div class="service-card" onclick="toggleService(3)">
+                <div class="icon">📈</div>
+                <h3>Collect & Report Statistics</h3>
+                <p>Deliver reliable national education data and analytics.</p>
+            </div>
+
+            <div class="service-card" onclick="toggleService(4)">
+                <div class="icon">🔍</div>
+                <h3>Scientific Peer Review</h3>
+                <p>Ensure high-quality research through expert evaluation.</p>
+            </div>
+
+        </div>
+
+        <!-- Expandable Info Panel -->
+        <div class="service-detail" id="serviceDetail">
+            <div class="detail-content">
+                <h3 id="detailTitle">Fund Education Sciences</h3>
+                <p id="detailText">
+                    We fund development and rigorous testing of innovative approaches designed to improve educational outcomes for students nationwide.
+                </p>
+                <a href="#" class="learn-more-btn">Learn More →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- ================= FUNDING SECTION ================= -->
+
+<section class="funding-section">
+    <div class="container funding-grid">
+
+        <div class="funding-image">
+            <img src="assets/teen-studty.jpeg" alt="Teenagers studying">
+        </div>
+
+        <div class="funding-content">
+            <h2>Fund Education Sciences</h2>
+            <p>
+                We fund development and rigorous testing of new approaches 
+                for improving education outcomes for all students.
+            </p>
+
+            <a href="#" class="primary-btn">Explore Funding Opportunities</a>
+        </div>
+
+    </div>
+</section>
+<!-- ================= FEATURED RESOURCE ================= -->
+
+<section class="featured-resource">
+    <div class="container">
+
+        <h2 class="section-title">Featured Resources and Reports</h2>
+
+        <div class="resource-card">
+
+            <div class="resource-logo">
+                <img src="assets/ieslogo.png" alt="IES Logo">
+            </div>
+
+            <div class="resource-content">
+                <span class="tag">Descriptive Study</span>
+
+                <h3>
+                    Examining the English Language Arts Course Placement System 
+                    at the College of the Marshall Islands
+                </h3>
+
+                <p>
+                    The College of the Marshall Islands (CMI) places many students 
+                    into developmental English language arts (ELA) courses...
+                </p>
+
+                <small>Publication number: REL 2026-006</small>
+
+                <br><br>
+
+                <a href="#" class="secondary-btn">View More</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FEATURED TOOLS ================= -->
+
+<section class="featured-tools">
+    <div class="container">
+
+        <h2 class="section-title">Featured Tools</h2>
+
+        <div class="tools-grid">
+
+            <div class="tool-card">
+                <h3>Elementary & Secondary School Locator</h3>
+                <p>Retrieve information on U.S. elementary schools, secondary schools, and districts.</p>
+                <a href="#" class="explore-link">Explore More →</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>Data Lab</h3>
+                <p>Online table and regression maker tools featuring 30+ federal education datasets.</p>
+                <a href="#" class="explore-link">Explore More →</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>IPEDS Data Explorer</h3>
+                <p>Access IPEDS data tools or download submitted datasets.</p>
+                <a href="#" class="explore-link">Explore More →</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>Postsecondary Institution Locator</h3>
+                <p>Retrieve information on all U.S. postsecondary institutions.</p>
+                <a href="#" class="explore-link">Explore More →</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>NAEP Data Explorer</h3>
+                <p>View national and state assessment results across subject areas.</p>
+                <a href="#" class="explore-link">Explore More →</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>Data Tools</h3>
+                <p>Explore our wide range of data tools related to education statistics.</p>
+                <a href="#" class="explore-link">Explore More →</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= LATEST BLOGS ================= -->
+
+<section class="latest-blogs">
+    <div class="container">
+
+        <h2 class="section-title">Latest Blogs</h2>
+
+        <div class="blog-slider">
+
+            <button class="slider-btn prev">&#10094;</button>
+
+            <div class="blog-track">
+
+                <!-- Blog 1 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/education-science.jpeg" alt="">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Thought Leadership</span>
+                        <h3>Reimagining the Institute of Education Sciences</h3>
+                        <p>This blog by Acting IES Director Matthew Soldner accompanies the release of Dr. Amber Northern's research...</p>
+                        <span class="blog-meta">Feb 27, 2026 • Matthew Soldner</span>
+                        <a href="#" class="blog-btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/improve.jpeg" alt="">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Policy & Research</span>
+                        <h3>Improving Education Through Data</h3>
+                        <p>Data-driven decision making improves transparency and educational effectiveness nationwide...</p>
+                        <span class="blog-meta">Feb 20, 2026 • IES Team</span>
+                        <a href="#" class="blog-btn">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Blog 3 -->
+<div class="blog-card">
+    <div class="blog-image">
+        <img src="assets/evidence.jpeg" alt="">
+        <div class="overlay"></div>
+    </div>
+    <div class="blog-content">
+        <span class="blog-tag">Education Innovation</span>
+        <h3>Advancing Evidence-Based Teaching Practices</h3>
+        <p>New research initiatives focus on scalable instructional strategies that enhance student achievement across diverse learning environments...</p>
+        <span class="blog-meta">Feb 15, 2026 • Research Division</span>
+        <a href="#" class="blog-btn">Read More</a>
+    </div>
+</div>
+
+            </div>
+
+            <button class="slider-btn next">&#10095;</button>
+
+        </div>
+
+        <div class="more-blogs">
+            <a href="#" class="explore-btn">Explore More Blogs</a>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= UPCOMING EVENTS ================= -->
+
+<section class="events-section">
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Upcoming Events</h2>
+            <a href="#" class="view-all">Browse all upcoming events</a>
+        </div>
+
+        <div class="events-grid">
+
+            <!-- Event 1 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">Jul</span>
+                    <span class="day">06</span>
+                    <span class="year">2026</span>
+                </div>
+
+                <div class="event-content">
+                    <span class="event-category">Workshop / Training</span>
+                    <h3>Summer Research Training Institute on Cluster-Randomized Trials</h3>
+                    <a href="#" class="event-btn">View More →</a>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="month">Aug</span>
+                    <span class="day">18</span>
+                    <span class="year">2026</span>
+                </div>
+
+                <div class="event-content">
+                    <span class="event-category">Workshop / Training</span>
+                    <h3>Multi-Tiered Approaches to Supporting Mental Health in Schools</h3>
+                    <a href="#" class="event-btn">View More →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Wave Top Border -->
+<div class="footer-wave">
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,40 C300,120 900,0 1440,60 L1440,120 L0,120 Z"></path>
+    </svg>
+</div>
+
+    <!-- ================= MODERN FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-top reveal">
+        <div class="container footer-grid">
+
+            <!-- Column 1 -->
+            <div class="footer-column">
+                <h3>Institute of Education Sciences</h3>
+                <ul>
+                    <li><a href="#">IES organizational chart</a></li>
+                    <li><a href="#">Scientific integrity statement</a></li>
+                    <li><a href="#">Accessibility statement</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="footer-column">
+                <h3>Our Website</h3>
+                <ul>
+                    <li><a href="#">Staff directory</a></li>
+                    <li><a href="#">Privacy and security policy</a></li>
+                    <li><a href="#">Newsflash</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="footer-column">
+                <h3>Related Sites</h3>
+                <ul>
+                    <li><a href="#">U.S. Department of Education</a></li>
+                    <li><a href="#">USAJOBS</a></li>
+                </ul>
+            </div>
+
+
+     
+    </form>
+</div>
+
+        </div>
+
+        <!-- Watermark Logo -->
+        <div class="footer-watermark">
+            IES
+        </div>
+
+    </div>
+
+    
+
+</footer>
+
+
+<!-- ================= CONTACT US ================= -->
+
+<section class="contact-section reveal">
+    <div class="container contact-container">
+
+        <!-- Left Side -->
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p>
+                Have questions about education research, funding opportunities, or data tools?
+                Our team at the Institute of Education Sciences is here to assist you.
+            </p>
+
+            <div class="contact-details">
+                <p><strong>Email:</strong> info@ies.gov</p>
+                <p><strong>Phone:</strong> +1 (202) 555-0123</p>
+                <p><strong>Address:</strong> Washington, DC, United States</p>
+            </div>
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="contact-form-card">
+            <form class="contact-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <div class="contact-bg-shapes">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+</div>
+    </div>
+
+    
+</section>
+<!-- Bottom Bar -->
+    <div class="footer-bottom">
+        <div class="container bottom-flex">
+
+            <div class="social-icons">
+                <a href="#">𝕏</a>
+                <a href="#">f</a>
+                <a href="#">in</a>
+            </div>
+
+            <p>© 2026 The Institute of Education Sciences. All Rights Reserved.</p>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
