@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IES Page</title>
+<link rel="stylesheet" href="../style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== PAGE HERO ===== */
+.page-hero {
+    padding: 140px 0 80px;
+    background: linear-gradient(135deg, #0b2e59, #1d4ed8);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+    top: -100px;
+    right: -100px;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+.page-hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.page-hero p {
+    max-width: 700px;
+    opacity: 0.9;
+}
+
+/* ===== PAGE CONTENT ===== */
+.page-section {
+    padding: 100px 0;
+    background: #f8fafc;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 60px;
+    color: #0b2e59;
+}
+
+/* ===== CARD GRID ===== */
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+    transition: 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    height: 4px;
+    width: 0%;
+    background: linear-gradient(to right, #1d4ed8, #0b2e59);
+    top: 0;
+    left: 0;
+    transition: 0.4s ease;
+}
+
+.card:hover::before {
+    width: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #0b2e59;
+}
+
+.card p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* ===== CTA SECTION ===== */
+.page-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    color: white;
+    text-align: center;
+}
+
+.page-cta h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.page-cta button {
+    padding: 14px 30px;
+    border: none;
+    background: white;
+    color: #0b2e59;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.page-cta button:hover {
+    transform: translateY(-3px);
+}
+
+/* ===== ANIMATION ===== */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+<body>
+
+<!-- HERO -->
+<section class="page-hero">
+    <div class="container">
+        <div class="breadcrumb">
+            Home / About Us / Leadership
+        </div>
+        <h1>Leadership & Governance</h1>
+        <p>
+            Guided by experienced leaders committed to scientific integrity,
+            transparency, and excellence in education research.
+        </p>
+    </div>
+</section>
+
+<!-- CONTENT -->
+<section class="page-section">
+    <div class="container">
+
+        <h2 class="section-title">Executive Leadership</h2>
+
+        <div class="grid-layout">
+
+            <div class="card reveal">
+                <h3>Director</h3>
+                <p>
+                    Provides strategic direction and ensures alignment with
+                    national education priorities and research standards.
+                </p>
+            </div>
+
+            <div class="card reveal">
+                <h3>Deputy Director</h3>
+                <p>
+                    Oversees program implementation, research coordination,
+                    and operational excellence across departments.
+                </p>
+            </div>
+
+            <div class="card reveal">
+                <h3>Chief Statistician</h3>
+                <p>
+                    Leads national data collection systems and ensures accuracy,
+                    reliability, and transparency in published statistics.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ADDITIONAL SECTION -->
+<section class="page-section">
+    <div class="container">
+
+        <h2 class="section-title">Advisory & Review Boards</h2>
+
+        <div class="grid-layout">
+
+            <div class="card reveal">
+                <h3>Scientific Advisory Board</h3>
+                <p>
+                    Independent experts who review research priorities,
+                    methodologies, and program effectiveness.
+                </p>
+            </div>
+
+            <div class="card reveal">
+                <h3>Peer Review Panels</h3>
+                <p>
+                    Panels of scholars ensuring competitive grant proposals
+                    meet rigorous scientific standards.
+                </p>
+            </div>
+
+            <div class="card reveal">
+                <h3>Ethics & Compliance Committee</h3>
+                <p>
+                    Ensures ethical research practices, transparency,
+                    and compliance with federal guidelines.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="page-cta">
+    <div class="container">
+        <h2>Leadership Dedicated to Integrity</h2>
+        <p>
+            Our governance structure ensures accountability, scientific rigor,
+            and responsible stewardship of public resources.
+        </p>
+        <button>Meet Our Leadership Team</button>
+    </div>
+</section>
+
+</body>
+
+<script>
+function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+    reveals.forEach((element) => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+        if (elementTop < windowHeight - 100) {
+            element.classList.add("active");
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+</script>
+
+</body>
+</html>
